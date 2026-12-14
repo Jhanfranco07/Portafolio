@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { AnimatePresence, motion, useScroll, useSpring } from 'motion/react';
-import logo from '@/assets/logo.png';
+import logo from '@/assets/logo.svg';
 import { openWhatsApp } from '../utils/whatsapp';
 
 export const navItems = [
