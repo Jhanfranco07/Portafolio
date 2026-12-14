@@ -134,11 +134,11 @@ export const projects: Project[] = [
     description:
       'Plataforma web para organizar tareas, cursos, exámenes y horarios con apoyo de inteligencia artificial.',
     longDescription:
-      'Aplicación fullstack de productividad académica que centraliza tareas, cursos, exámenes, recordatorios y planificación semanal. Incluye seguimiento del progreso, autenticación y un asistente con IA conectado al contexto real del estudiante.',
+      'Aplicación fullstack de productividad académica que centraliza tareas, cursos, exámenes, trabajos grupales y planificación semanal. Incluye seguimiento del progreso, un asistente con IA conectado al contexto real del estudiante y una landing con animación 3D y video en 4K.',
     category: 'IA aplicada',
     technologies: ['React', 'TypeScript', 'Node.js', 'PostgreSQL', 'OpenAI API'],
-    highlights: ['Gestión de tareas y cursos', 'Planificador semanal', 'Asistente académico con IA', 'Autenticación con Google'],
-    image: '/images/studyflow-ai.png',
+    highlights: ['Gestión de tareas y cursos', 'Planificador semanal', 'Asistente académico con IA', 'Trabajos grupales', 'Autenticación con Google', 'Landing con video 3D en 4K'],
+    image: '/images/studyflow-ai.jpg',
     liveUrl: 'https://study-flow-ai-usil.vercel.app/'
   },
   {
