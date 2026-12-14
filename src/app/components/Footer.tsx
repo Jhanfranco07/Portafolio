@@ -1,5 +1,5 @@
 import { Github, Linkedin, Mail } from 'lucide-react';
-import logo from '@/assets/logo.png';
+import logo from '@/assets/logo.svg';
 import { contactInfo } from '../data/content';
 import { openWhatsApp } from '../utils/whatsapp';
 import { WhatsAppIcon } from './BrandIcons';
